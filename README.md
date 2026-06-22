@@ -16,7 +16,7 @@ Single-page, vanilla HTML/CSS/JS, **sin frameworks, sin build step, sin dependen
 
 <br/>
 
-![Hero preview](./imgs/preview-hero.jpg)
+![Hero preview](./imgs/preview-hero.png)
 
 <br/>
 
@@ -120,7 +120,7 @@ despierta-2026/
 
 <br/>
 
-![Discover section preview](./imgs/preview-discover.jpg)
+![Discover section preview](./imgs/preview-discover.png)
 
 ---
 
@@ -156,7 +156,7 @@ Toda la lógica visual está en [`spec.md`](./spec.md). Puntos destacados:
 
 <br/>
 
-![Final quote preview](./imgs/preview-final.jpg)
+![Final quote preview](./imgs/preview-final.png)
 
 ---
 
